@@ -122,6 +122,144 @@
       section { padding: 45px 6%; }
     }
   </style>
+  /* ABOUT ME SECTION */
+
+.about-section {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 55px;
+  align-items: start;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* PROFILE PHOTOGRAPH */
+
+.about-photo {
+  position: sticky;
+  top: 30px;
+}
+
+.about-photo img {
+  width: 100%;
+  height: auto;
+  max-height: 550px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 22px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  display: block;
+}
+
+.photo-caption {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #648574;
+  font-style: italic;
+}
+
+/* ABOUT CONTENT */
+
+.about-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #648574;
+  margin-bottom: 10px;
+}
+
+.about-content h2 {
+  font-size: 40px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.about-content h3 {
+  color: #527663;
+  font-size: 21px;
+  font-weight: normal;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.about-content p {
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+/* PERSONAL QUOTE */
+
+.about-quote {
+  background: #e8f0e8;
+  padding: 25px;
+  border-left: 4px solid #315c4a;
+  border-radius: 0 12px 12px 0;
+  font-size: 18px;
+  font-style: italic;
+  color: #315c4a;
+  margin: 30px 0;
+}
+
+/* CLOSING MESSAGE */
+
+.about-closing {
+  color: #315c4a;
+  font-size: 18px !important;
+}
+
+/* LINKEDIN */
+
+.about-linkedin {
+  margin-top: 20px;
+}
+
+.about-linkedin a {
+  color: #315c4a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.about-linkedin a:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .about-photo {
+    position: static;
+  }
+
+  .about-photo img {
+    max-height: 450px;
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+  }
+
+  .about-content h3 {
+    font-size: 19px;
+  }
+
+  .about-content p {
+    font-size: 15px;
+  }
+
+}
 </head>
 
 <body>
@@ -154,30 +292,123 @@
     </p>
   </div>
 
-  <section id="about">
-    <div class="about-photo">
-  <img
-    src="dhaval-profile.png"
-    alt="Portrait of Dhaval Harshad Dhoyda"
-    loading="lazy"
-  >
-</div>
-    <h2>Hi, I'm Dhaval.</h2>
+  <section id="about" class="about-section">
+
+  <div class="about-photo">
+    <img
+      src="dhaval-profile.png"
+      alt="Portrait of Dhaval Dhoyda"
+      loading="lazy"
+    >
+    <div class="photo-caption">
+      <span>🌿</span> A conversation can change someone's day.
+    </div>
+  </div>
+
+  <div class="about-content">
+
+    <span class="about-label">THE PERSON BEHIND LET US TALK</span>
+
+    <h2>Hi, I'm Dhaval!</h2>
+
+    <h3>
+      Just someone who loves meeting new people,
+      hearing their stories, and making meaningful connections.
+    </h3>
+
     <p>
-      My name is Dhaval Dhoyda, and I believe everyone
-      deserves to feel heard.
+      Hello! My name is <strong>Dhaval Dhoyda</strong>,
+      and I live in the beautiful city of Ottawa, Canada.
     </p>
+
     <p>
-      Life gives us moments of happiness, uncertainty, struggle,
-      and growth. Sometimes, we don't need someone to fix things.
-      We simply need someone who will listen.
+      One of my favourite things in life is meeting new people.
+      I genuinely enjoy getting to know someone, hearing about
+      their experiences, understanding different perspectives,
+      and discovering the stories that make each person unique.
     </p>
+
     <p>
-      I'm not a therapist or professional counsellor.
-      I'm someone who values meaningful human connections
-      and wants to offer a respectful space for conversation.
+      I've always believed that every person we meet has
+      something to teach us. Everyone has their own journey,
+      filled with achievements, challenges, dreams,
+      unexpected turns, and lessons learned along the way.
     </p>
-  </section>
+
+    <p>
+      Sometimes, the most meaningful connections begin
+      with something as simple as sitting down for a coffee
+      and having an honest conversation.
+    </p>
+
+    <div class="about-quote">
+      "You don't always need someone to give you advice.
+      Sometimes, you just need someone who genuinely listens."
+    </div>
+
+    <h3>Why I Started Let Us Talk</h3>
+
+    <p>
+      I started <strong>Let Us Talk</strong> because I believe
+      human connection matters.
+    </p>
+
+    <p>
+      Life can get busy, and sometimes we don't have
+      the opportunity to express what's on our minds.
+      Whether we're celebrating something wonderful,
+      facing a difficult situation, or simply wanting
+      to share our thoughts, having someone willing
+      to listen can make a difference.
+    </p>
+
+    <p>
+      I'm not a therapist, psychologist, or professional
+      counsellor. I'm simply someone who enjoys meaningful
+      conversations and wants to offer a welcoming,
+      respectful, and judgment-free space.
+    </p>
+
+    <p>
+      There's no pressure to share anything you're
+      uncomfortable discussing, and you don't need
+      a particular reason to reach out.
+    </p>
+
+    <p>
+      If you're in Ottawa and would like to meet for
+      a conversation at a public café, library, or
+      community space, I'd be happy to connect.
+    </p>
+
+    <p class="about-closing">
+      <strong>
+        No judgment. No expectations. Just a genuine conversation.
+      </strong>
+    </p>
+
+    <a
+      class="button"
+      href="https://docs.google.com/forms/d/e/1FAIpQLSd1cxO-zGcoyi7vR6Da6PvHi_11xlJdQXlhV31ypyEaHOdRxQ/viewform?usp=publish-editor"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ☕ Let's Talk Over Coffee
+    </a>
+
+    <p class="about-linkedin">
+      <a
+        href="https://www.linkedin.com/in/dhaval-dhoyda/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Connect with me on LinkedIn ↗
+      </a>
+    </p>
+
+  </div>
+
+</section>
 
   <section id="how">
     <h2>How Let Us Talk Works</h2>
